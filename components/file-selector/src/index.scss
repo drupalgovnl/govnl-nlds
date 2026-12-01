@@ -1,0 +1,74 @@
+/**
+ * @license EUPL-1.2
+ * Copyright (c) 2021-2026 dictu
+ */
+
+@use "mixin" as mixin;
+
+.dictu-file-selector {
+  @include mixin.dictu-file-selector;
+}
+
+.dictu-file-selector__input {
+  @include mixin.dictu-file-selector__input;
+}
+
+.dictu-file-selector__files {
+  @include mixin.dictu-file-selector__files;
+}
+
+.dictu-selected-file {
+  @include mixin.dictu-selected-file;
+}
+
+.dictu-selected-file--error {
+  @include mixin.dictu-selected-file--error;
+}
+
+.dictu-selected-file__header {
+  @include mixin.dictu-selected-file__header;
+}
+
+.dictu-selected-file__name {
+  @include mixin.dictu-selected-file__name;
+}
+
+.dictu-selected-file__actions {
+  @include mixin.dictu-selected-file__actions;
+}
+
+.dictu-selected-file__icon {
+  @include mixin.dictu-selected-file__icon;
+}
+
+.dictu-selected-file__icon--error {
+  @include mixin.dictu-selected-file__icon--error;
+}
+
+.dictu-selected-file__icon--loading {
+  @include mixin.dictu-selected-file__icon--loading;
+}
+
+.dictu-selected-file__remove-button {
+  @include mixin.dictu-selected-file__remove-button;
+
+  &:hover {
+    @include mixin.dictu-selected-file__remove-button-hover;
+  }
+
+  &:focus-visible {
+    @include mixin.dictu-selected-file__remove-button-focus;
+  }
+}
+
+.dictu-selected-file__body {
+  @include mixin.dictu-selected-file__body;
+}
+
+.dictu-selected-file__message {
+  @include mixin.dictu-selected-file__message;
+}
+
+.dictu-selected-file__description {
+  @include mixin.dictu-selected-file__description;
+}
