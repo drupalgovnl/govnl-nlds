@@ -45,10 +45,6 @@
   @include mixin.dictu-selected-file__icon--error;
 }
 
-.dictu-selected-file__icon--loading {
-  @include mixin.dictu-selected-file__icon--loading;
-}
-
 .dictu-selected-file__remove-button {
   @include mixin.dictu-selected-file__remove-button;
 

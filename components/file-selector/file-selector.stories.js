@@ -68,7 +68,7 @@ export default {
     files: {
       control: 'object',
       description:
-        'Weergave van geselecteerde bestanden. Een item heeft name, optioneel status (default, loading, error), errorMessage, errorDescription en removeLabel.',
+        'Weergave van geselecteerde bestanden. Een item heeft name, optioneel status (default, error), errorMessage, errorDescription en removeLabel.',
     },
   },
   component: FileSelector,
@@ -100,13 +100,6 @@ export const MultipleFiles = {
     id: 'file-selector-multiple',
     multiple: true,
     files: [{ name: 'file-name.jpg' }, { name: 'file-name-2.pdf' }, { name: 'file-name-3.docx' }],
-  },
-};
-
-export const Loading = {
-  args: {
-    id: 'file-selector-loading',
-    files: [{ name: 'file-name.jpg', status: 'loading' }],
   },
 };
 

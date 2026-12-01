@@ -89,10 +89,6 @@
   color: var(--govnl-selected-file-error-icon-color);
 }
 
-@mixin dictu-selected-file__icon--loading {
-  color: var(--govnl-selected-file-loading-icon-color);
-}
-
 @mixin dictu-selected-file__remove-button {
   --govnl-icon-size: var(--govnl-selected-file-icon-size);
 

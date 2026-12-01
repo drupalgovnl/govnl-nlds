@@ -46,17 +46,6 @@ test.describe('File Selector', () => {
     });
   });
 
-  test('Loading', async ({ page }) => {
-    await page.goto('/iframe.html?id=componenten-form-elements-file-selector--loading');
-    await page.waitForSelector('.dictu-file-selector', { timeout: 5000 });
-
-    await expect(page).toHaveScreenshot('file-selector-loading.png', {
-      maxDiffPixelRatio: VISUAL_DIFF_THRESHOLD,
-      animations: 'disabled',
-      fullPage: false,
-    });
-  });
-
   test('File Error', async ({ page }) => {
     await page.goto('/iframe.html?id=componenten-form-elements-file-selector--file-error');
     await page.waitForSelector('.dictu-file-selector', { timeout: 5000 });
