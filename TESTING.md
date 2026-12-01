@@ -89,7 +89,7 @@ npm run test:visual -- --grep "Card"
 # Run a single test by name (use from packages/storybook when the name contains spaces)
 cd packages/storybook && npx playwright test --config test-visual/playwright.config.ts --grep "Full Card Link"
 
-# Run with browser visible
+# Run with browser visible (for watching only, see "Headed mode" below)
 npm run test:visual:headed
 
 # Open the interactive Playwright UI
@@ -98,6 +98,26 @@ npm run test:visual:debug
 # Open the HTML test report from the last run
 npm run test:visual:report
 ```
+
+#### Headed mode
+
+Expect many visual tests to fail in headed mode (`test:visual:headed`), even
+when they pass with `test:visual`. This is not a timing problem: the differences
+are sub-pixel shifts in text and underlines, not missing content. Headed Firefox
+renders through the GPU with macOS font smoothing, while the baselines are made
+with headless Firefox, which uses a software renderer. With the strict 0.01%
+threshold, these small differences show up as failures, mostly in text-heavy
+components such as table, modal, quote and link.
+
+- Only headless results count: `test:visual`, CI and all baselines are headless.
+- Use headed mode only to watch tests run. To step through a test, use
+  `test:visual:debug` instead: Playwright's UI mode renders headless, so its
+  screenshot comparisons stay valid.
+- Never update baselines in headed mode (`--headed` together with
+  `--update-snapshots`). The baselines would then only match headed runs, and
+  `test:visual` and CI would fail.
+- Do not loosen `VISUAL_DIFF_THRESHOLD` to make headed runs pass. That would
+  also hide real text regressions, such as a changed font weight or underline.
 
 ### Updating baselines
 
