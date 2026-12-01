@@ -49,4 +49,49 @@ test.describe('Step indicator', () => {
       fullPage: false,
     });
   });
+
+  test('Horizontal start', async ({ page }) => {
+    await page.goto('/iframe.html?id=componenten-form-elements-step-indicator--horizontal-start');
+    await page.waitForSelector('.dictu-step-indicator', { timeout: 5000 });
+
+    await expect(page).toHaveScreenshot('step-indicator-horizontal-start.png', {
+      maxDiffPixelRatio: VISUAL_DIFF_THRESHOLD,
+      animations: 'disabled',
+      fullPage: false,
+    });
+  });
+
+  test('Horizontal end', async ({ page }) => {
+    await page.goto('/iframe.html?id=componenten-form-elements-step-indicator--horizontal-end');
+    await page.waitForSelector('.dictu-step-indicator', { timeout: 5000 });
+
+    await expect(page).toHaveScreenshot('step-indicator-horizontal-end.png', {
+      maxDiffPixelRatio: VISUAL_DIFF_THRESHOLD,
+      animations: 'disabled',
+      fullPage: false,
+    });
+  });
+
+  test('Compact', async ({ page }) => {
+    await page.goto('/iframe.html?id=componenten-form-elements-step-indicator--compact');
+    await page.waitForSelector('.dictu-step-indicator--compact', { timeout: 5000 });
+
+    await expect(page).toHaveScreenshot('step-indicator-compact.png', {
+      maxDiffPixelRatio: VISUAL_DIFF_THRESHOLD,
+      animations: 'disabled',
+      fullPage: false,
+    });
+  });
+
+  test('Compact expanded', async ({ page }) => {
+    await page.goto('/iframe.html?id=componenten-form-elements-step-indicator--compact-expanded');
+    await page.waitForSelector('.dictu-step-indicator--compact', { timeout: 5000 });
+    await page.locator('.dictu-step-indicator__disclosure[open]').waitFor();
+
+    await expect(page).toHaveScreenshot('step-indicator-compact-expanded.png', {
+      maxDiffPixelRatio: VISUAL_DIFF_THRESHOLD,
+      animations: 'disabled',
+      fullPage: false,
+    });
+  });
 });
