@@ -47,14 +47,6 @@
 
 .dictu-selected-file__remove-button {
   @include mixin.dictu-selected-file__remove-button;
-
-  &:hover {
-    @include mixin.dictu-selected-file__remove-button-hover;
-  }
-
-  &:focus-visible {
-    @include mixin.dictu-selected-file__remove-button-focus;
-  }
 }
 
 .dictu-selected-file__body {

@@ -90,33 +90,7 @@
 }
 
 @mixin dictu-selected-file__remove-button {
-  --govnl-icon-size: var(--govnl-selected-file-icon-size);
-
-  align-items: center;
-  background-color: transparent;
-  border: 0;
-  border-radius: var(--govnl-selected-file-border-radius);
-  box-sizing: border-box;
-  color: var(--govnl-selected-file-remove-button-color);
-  cursor: pointer;
-  display: inline-flex;
   flex-shrink: 0;
-  justify-content: center;
-  margin: 0;
-  min-block-size: var(--govnl-selected-file-remove-button-min-block-size);
-  min-inline-size: var(--govnl-selected-file-remove-button-min-inline-size);
-  padding: 0;
-}
-
-@mixin dictu-selected-file__remove-button-hover {
-  background-color: var(--govnl-selected-file-remove-button-hover-background-color);
-  color: var(--govnl-selected-file-remove-button-hover-color);
-}
-
-@mixin dictu-selected-file__remove-button-focus {
-  background-color: var(--govnl-selected-file-remove-button-focus-background-color);
-  color: var(--govnl-selected-file-remove-button-focus-color);
-  outline-color: var(--govnl-selected-file-remove-button-focus-outline-color);
 }
 
 @mixin dictu-selected-file__body {
