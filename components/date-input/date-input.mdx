@@ -1,0 +1,76 @@
+import { Canvas, Meta, Markdown, ArgTypes, Title, Subtitle } from '@storybook/addon-docs/blocks';
+import * as DateInputStories from './date-input.stories.js';
+import Readme from './README.md?raw';
+
+<Meta of={DateInputStories} title="Componenten/Form elements/Date input" />
+
+<Title>Date input</Title>
+
+<Subtitle>
+  Een date input is een invoerveld, vaak met een kalendericoon, waarmee gebruikers een datum kunnen
+  selecteren of invoeren. Het is een standaard HTML-element; de weergave van de datum kan per
+  browser en besturingssysteem verschillen.
+</Subtitle>
+
+<Canvas of={DateInputStories.Default} sourceState="none" />
+
+## Parameters
+
+<ArgTypes of={DateInputStories} />
+
+<Markdown>{Readme}</Markdown>
+
+## Wanneer gebruik je de Date Input component
+
+Gebruik de Date Input component wanneer de gebruiker een datum moet invoeren of kiezen.
+
+## Richtlijnen
+
+- Gebruik de Date Input component in combinatie met de [Label
+  component](?path=/docs/componenten-form-elements-label--docs)
+- De exacte weergave van een lege of gevulde datum hangt af van de browser en het
+  besturingssysteem
+
+## Ontbrekende tokens
+
+Deze waarden komen niet uit de date-input tokens en zijn bewust niet verzonnen in de CSS:
+
+- Geen `inline-size`; de Figma-symbol is 328px breed, de component volgt de inhoud
+- Geen icoonkleuren voor hover, active, focus of error; alleen `icon.color` bestaat
+- Geen placeholder-kleur; `type="date"` gebruikt geen placeholder
+- Geen disabled- of read-only tokens; die states staan niet in het ontwerp
+- Geen focus outline width, style of offset op dit component; die blijven op de gedeelde
+  focus ring
+
+## Voorbeelden
+
+### Default
+
+<Canvas of={DateInputStories.Default} />
+
+### Hover
+
+<Canvas of={DateInputStories.Hover} />
+
+### Active
+
+<Canvas of={DateInputStories.Active} />
+
+### Focus
+
+<Canvas of={DateInputStories.Focus} />
+
+### Error
+
+Wanneer je visueel wilt laten zien dat de invoer van het inputveld foutief is, voeg dan de
+class `dictu-date-input--error` toe aan het date-input element.
+
+<Canvas of={DateInputStories.Error} />
+
+## Relevante WCAG succescriteria
+
+(nog in te vullen)
+
+## Help mee om deze component te verbeteren
+
+- Neem deel aan de discussie over de Date Input component op GitHub.

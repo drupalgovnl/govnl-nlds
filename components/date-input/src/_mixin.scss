@@ -1,0 +1,103 @@
+/**
+ * @license EUPL-1.2
+ * Copyright (c) 2021-2025 dictu
+ */
+
+@mixin dictu-date-input {
+  align-items: center;
+  background-color: var(--govnl-date-input-background-color);
+  border: var(--govnl-date-input-border-width) solid var(--govnl-date-input-border-color);
+  border-radius: var(--govnl-date-input-border-radius);
+  box-sizing: border-box;
+  color: var(--govnl-date-input-color);
+  column-gap: var(--govnl-date-input-column-gap);
+  display: inline-flex;
+  font-family: var(--govnl-date-input-font-family);
+  font-size: var(--govnl-date-input-font-size);
+  font-weight: var(--govnl-date-input-font-weight);
+  line-height: var(--govnl-date-input-line-height);
+  min-block-size: var(--govnl-date-input-min-block-size);
+  padding-block: var(--govnl-date-input-padding-block-start) var(--govnl-date-input-padding-block-end);
+  padding-inline: var(--govnl-date-input-padding-inline-start) var(--govnl-date-input-padding-inline-end);
+  position: relative;
+}
+
+@mixin dictu-date-input-hover {
+  background-color: var(--govnl-date-input-hover-background-color);
+  border-color: var(--govnl-date-input-hover-border-color);
+  color: var(--govnl-date-input-hover-color);
+}
+
+@mixin dictu-date-input-active {
+  background-color: var(--govnl-date-input-active-background-color);
+  border-color: var(--govnl-date-input-active-border-color);
+  color: var(--govnl-date-input-active-color);
+}
+
+@mixin dictu-date-input-focus {
+  background-color: var(--govnl-date-input-focus-background-color);
+  border-color: var(--govnl-date-input-focus-border-color);
+  color: var(--govnl-date-input-focus-color);
+  outline-color: var(--govnl-date-input-focus-outline-color);
+}
+
+@mixin dictu-date-input--error {
+  background-color: var(--govnl-date-input-error-background-color);
+  border: var(--govnl-date-input-error-border-width) solid var(--govnl-date-input-error-border-color);
+  color: var(--govnl-date-input-error-color);
+}
+
+@mixin dictu-date-input__control {
+  appearance: none;
+  background-color: transparent;
+  border: 0;
+  color: inherit;
+  flex: 1 1 auto;
+  font: inherit;
+  inline-size: 100%;
+  margin: 0;
+  min-inline-size: 0;
+  outline: none;
+  padding: 0;
+
+  &::-webkit-calendar-picker-indicator {
+    block-size: var(--govnl-date-input-icon-size);
+    cursor: pointer;
+    inline-size: var(--govnl-date-input-icon-size);
+    margin: 0;
+    opacity: 0;
+    padding: 0;
+  }
+
+  &::-webkit-datetime-edit,
+  &::-webkit-datetime-edit-fields-wrapper,
+  &::-webkit-datetime-edit-text,
+  &::-webkit-datetime-edit-day-field,
+  &::-webkit-datetime-edit-month-field,
+  &::-webkit-datetime-edit-year-field {
+    padding: 0;
+  }
+
+  &::-moz-calendar-picker-indicator {
+    block-size: var(--govnl-date-input-icon-size);
+    cursor: pointer;
+    inline-size: var(--govnl-date-input-icon-size);
+    margin: 0;
+    opacity: 0;
+    padding: 0;
+  }
+}
+
+@mixin dictu-date-input__icon {
+  background-color: inherit;
+  block-size: var(--govnl-date-input-icon-size);
+  color: var(--govnl-date-input-icon-color);
+  flex-shrink: 0;
+  inline-size: var(--govnl-date-input-icon-size);
+  inset-block-start: 50%;
+  inset-inline-end: var(--govnl-date-input-padding-inline-end);
+  pointer-events: none;
+  position: absolute;
+  transform: translateY(-50%);
+  z-index: 1;
+}
