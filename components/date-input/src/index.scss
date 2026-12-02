@@ -41,6 +41,10 @@
   @include mixin.dictu-date-input--error;
 }
 
+.dictu-date-input__control-wrap {
+  @include mixin.dictu-date-input__control-wrap;
+}
+
 .dictu-date-input__control {
   @include mixin.dictu-date-input__control;
 }

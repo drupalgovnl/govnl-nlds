@@ -31,17 +31,6 @@ Gebruik de Date Input component wanneer de gebruiker een datum moet invoeren of 
 - De exacte weergave van een lege of gevulde datum hangt af van de browser en het
   besturingssysteem
 
-## Ontbrekende tokens
-
-Deze waarden komen niet uit de date-input tokens en zijn bewust niet verzonnen in de CSS:
-
-- Geen `inline-size`; de Figma-symbol is 328px breed, de component volgt de inhoud
-- Geen icoonkleuren voor hover, active, focus of error; alleen `icon.color` bestaat
-- Geen placeholder-kleur; `type="date"` gebruikt geen placeholder
-- Geen disabled- of read-only tokens; die states staan niet in het ontwerp
-- Geen focus outline width, style of offset op dit component; die blijven op de gedeelde
-  focus ring
-
 ## Voorbeelden
 
 ### Default
@@ -69,8 +58,31 @@ class `dictu-date-input--error` toe aan het date-input element.
 
 ## Relevante WCAG succescriteria
 
-(nog in te vullen)
+- [1.3.1 Info and Relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html):
+  koppel de date input altijd aan een label via `for`/`id`
+- [1.4.1 Use of Color](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html):
+  de error state gebruikt naast kleur ook een dikkere rand; combineer met een
+  foutmelding via het form field
+- [1.4.11 Non-text Contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html):
+  rand, icoon en focusindicator hebben voldoende contrast
+- [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html):
+  de datum is volledig met het toetsenbord in te voeren en te wijzigen
+- [2.4.7 Focus Visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html):
+  de focus state toont een zichtbare focusring
+- [3.3.1 Error Identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html):
+  markeer ongeldige invoer met de error state en een tekstuele foutmelding
+- [3.3.2 Labels or Instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html):
+  geef het veld een duidelijk label; leg het verwachte datumformaat uit waar nodig
+- [4.1.2 Name, Role, Value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html):
+  native `input type="date"` behoudt naam, rol en waarde; gebruik `aria-invalid`
+  bij fouten
 
 ## Help mee om deze component te verbeteren
 
 - Neem deel aan de discussie over de Date Input component op GitHub.
+- Bied een wijzigingsvoorstel aan op GitHub.
+
+## Heb je hulp nodig?
+
+Heb je een vraag over deze component of het DICTU Design System? [Neem dan contact
+op met het team](?path=/docs/informatie-team--docs).

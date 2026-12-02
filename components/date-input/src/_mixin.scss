@@ -19,7 +19,6 @@
   min-block-size: var(--govnl-date-input-min-block-size);
   padding-block: var(--govnl-date-input-padding-block-start) var(--govnl-date-input-padding-block-end);
   padding-inline: var(--govnl-date-input-padding-inline-start) var(--govnl-date-input-padding-inline-end);
-  position: relative;
 }
 
 @mixin dictu-date-input-hover {
@@ -47,22 +46,27 @@
   color: var(--govnl-date-input-error-color);
 }
 
+@mixin dictu-date-input__control-wrap {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  overflow: hidden;
+}
+
 @mixin dictu-date-input__control {
   appearance: none;
   background-color: transparent;
   border: 0;
   color: inherit;
-  flex: 1 1 auto;
+  display: block;
   font: inherit;
-  inline-size: 100%;
+  inline-size: calc(100% + var(--govnl-date-input-icon-size));
   margin: 0;
-  min-inline-size: 0;
+  max-inline-size: none;
   outline: none;
   padding: 0;
 
   &::-webkit-calendar-picker-indicator {
     block-size: var(--govnl-date-input-icon-size);
-    cursor: pointer;
     inline-size: var(--govnl-date-input-icon-size);
     margin: 0;
     opacity: 0;
@@ -80,7 +84,6 @@
 
   &::-moz-calendar-picker-indicator {
     block-size: var(--govnl-date-input-icon-size);
-    cursor: pointer;
     inline-size: var(--govnl-date-input-icon-size);
     margin: 0;
     opacity: 0;
@@ -89,15 +92,9 @@
 }
 
 @mixin dictu-date-input__icon {
-  background-color: inherit;
   block-size: var(--govnl-date-input-icon-size);
   color: var(--govnl-date-input-icon-color);
   flex-shrink: 0;
   inline-size: var(--govnl-date-input-icon-size);
-  inset-block-start: 50%;
-  inset-inline-end: var(--govnl-date-input-padding-inline-end);
   pointer-events: none;
-  position: absolute;
-  transform: translateY(-50%);
-  z-index: 1;
 }

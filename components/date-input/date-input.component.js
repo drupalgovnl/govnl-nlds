@@ -36,6 +36,10 @@ export function DateInput({ id, name, value, required, error, classNames = [] })
     control.ariaInvalid = true;
   }
 
+  const controlWrap = document.createElement('span');
+  controlWrap.classList.add('dictu-date-input__control-wrap');
+  controlWrap.append(control);
+
   field.addEventListener('click', () => {
     if (typeof control.showPicker === 'function') {
       try {
@@ -46,7 +50,7 @@ export function DateInput({ id, name, value, required, error, classNames = [] })
     }
   });
 
-  field.append(control, Icon({ icon: calendarIcon, classNames: ['dictu-date-input__icon'] }));
+  field.append(controlWrap, Icon({ icon: calendarIcon, classNames: ['dictu-date-input__icon'] }));
 
   return field;
 }
