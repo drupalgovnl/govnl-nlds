@@ -4,7 +4,6 @@
  */
 
 @use "mixin" as mixin;
-@use "pkg:@dictu/icon/dist/index" as icon;
 @use "pkg:@dictu/utility-focus-ring/src/mixin" as focus-ring-utility;
 
 .dictu-date-input {
