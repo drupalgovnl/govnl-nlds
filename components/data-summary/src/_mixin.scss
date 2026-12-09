@@ -21,30 +21,30 @@
 }
 
 @mixin dictu-data-summary__head {
-  align-items: center;
+  align-items: var(--govnl-data-summary-head-align-items);
   column-gap: var(--govnl-data-summary-head-column-gap);
   display: flex;
 }
 
 @mixin dictu-data-summary__title {
-  flex: 1 1 auto;
-  min-inline-size: 0;
+  flex: var(--govnl-data-summary-title-flex);
+  min-inline-size: var(--govnl-data-summary-title-min-inline-size);
 }
 
 @mixin dictu-data-summary__heading {
-  align-items: center;
+  align-items: var(--govnl-data-summary-heading-align-items);
   column-gap: var(--govnl-data-summary-head-title-column-gap);
   display: flex;
-  margin-block: 0;
-  margin-inline: 0;
+  margin-block: var(--govnl-data-summary-heading-margin-block);
+  margin-inline: var(--govnl-data-summary-heading-margin-inline);
 }
 
 @mixin dictu-data-summary__heading-text {
-  min-inline-size: 0;
+  min-inline-size: var(--govnl-data-summary-heading-text-min-inline-size);
 }
 
 @mixin dictu-data-summary__marker {
-  align-items: center;
+  align-items: var(--govnl-data-summary-marker-align-items);
   background-color: var(--govnl-step-indicator-marker-upcoming-background-color);
   block-size: var(--govnl-step-indicator-marker-size);
   border-color: var(--govnl-step-indicator-marker-upcoming-border-color);
@@ -74,13 +74,15 @@
 @mixin dictu-data-summary__content {
   display: flex;
   flex-direction: column;
-  margin: 0;
-  padding: 0;
+  margin-block: var(--govnl-data-summary-content-margin-block);
+  margin-inline: var(--govnl-data-summary-content-margin-inline);
+  padding-block: var(--govnl-data-summary-content-padding-block);
+  padding-inline: var(--govnl-data-summary-content-padding-inline);
   row-gap: var(--govnl-data-summary-content-row-gap);
 }
 
 @mixin dictu-data-summary__item {
-  align-items: flex-start;
+  align-items: var(--govnl-data-summary-content-item-align-items);
   column-gap: var(--govnl-data-summary-content-item-column-gap);
   display: flex;
 
@@ -94,50 +96,54 @@
   color: var(--govnl-data-summary-item-label-color);
   flex: 0 0 var(--govnl-data-summary-content-item-key-flex-basis);
   font-weight: var(--govnl-data-summary-item-label-font-weight);
-  margin: 0;
-  padding: 0;
+  margin-block: var(--govnl-data-summary-item-label-margin-block);
+  margin-inline: var(--govnl-data-summary-item-label-margin-inline);
+  padding-block: var(--govnl-data-summary-item-label-padding-block);
+  padding-inline: var(--govnl-data-summary-item-label-padding-inline);
 
   @media (width <= 48em) {
-    flex: none;
+    flex: var(--govnl-data-summary-item-label-mobile-flex);
   }
 }
 
 @mixin dictu-data-summary__item-value {
-  align-items: flex-start;
+  align-items: var(--govnl-data-summary-item-value-align-items);
   color: var(--govnl-data-summary-item-value-color);
   column-gap: var(--govnl-data-summary-content-item-column-gap);
   display: flex;
-  flex: 1 1 auto;
+  flex: var(--govnl-data-summary-item-value-flex);
   font-weight: var(--govnl-data-summary-item-value-font-weight);
-  margin: 0;
-  min-inline-size: 0;
-  overflow-wrap: anywhere;
-  padding: 0;
+  margin-block: var(--govnl-data-summary-item-value-margin-block);
+  margin-inline: var(--govnl-data-summary-item-value-margin-inline);
+  min-inline-size: var(--govnl-data-summary-item-value-min-inline-size);
+  overflow-wrap: var(--govnl-data-summary-item-value-overflow-wrap);
+  padding-block: var(--govnl-data-summary-item-value-padding-block);
+  padding-inline: var(--govnl-data-summary-item-value-padding-inline);
 
   @media (width <= 48em) {
-    flex: none;
+    flex: var(--govnl-data-summary-item-value-mobile-flex);
     flex-direction: column;
     row-gap: var(--govnl-data-summary-content-item-column-gap);
   }
 }
 
 @mixin dictu-data-summary__item-value-content {
-  flex: 1 1 auto;
-  min-inline-size: 0;
+  flex: var(--govnl-data-summary-item-value-content-flex);
+  min-inline-size: var(--govnl-data-summary-item-value-content-min-inline-size);
 }
 
 @mixin dictu-data-summary__item-value-line {
-  display: block;
+  display: var(--govnl-data-summary-item-value-line-display);
 }
 
 @mixin dictu-data-summary__item-action {
   flex: 0 0 var(--govnl-data-summary-content-item-action-flex-basis);
-  margin-inline-start: auto;
-  text-align: end;
+  margin-inline-start: var(--govnl-data-summary-item-action-margin-inline-start);
+  text-align: var(--govnl-data-summary-item-action-text-align);
 
   @media (width <= 48em) {
-    flex: none;
-    margin-inline-start: 0;
-    text-align: start;
+    flex: var(--govnl-data-summary-item-action-mobile-flex);
+    margin-inline-start: var(--govnl-data-summary-item-action-mobile-margin-inline-start);
+    text-align: var(--govnl-data-summary-item-action-mobile-text-align);
   }
 }

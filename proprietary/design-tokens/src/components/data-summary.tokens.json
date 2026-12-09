@@ -18,7 +18,27 @@
           "$type": "dimension",
           "$value": "{govnl.space.2xs}"
         },
+        "margin-block": {
+          "$type": "dimension",
+          "$value": "0px"
+        },
+        "margin-inline": {
+          "$type": "dimension",
+          "$value": "0px"
+        },
+        "padding-block": {
+          "$type": "dimension",
+          "$value": "0px"
+        },
+        "padding-inline": {
+          "$type": "dimension",
+          "$value": "0px"
+        },
         "item": {
+          "align-items": {
+            "$type": "other",
+            "$value": "flex-start"
+          },
           "column-gap": {
             "$type": "dimension",
             "$value": "{govnl.space.2xs}"
@@ -46,9 +66,35 @@
           "font-weight": {
             "$type": "fontWeights",
             "$value": "{govnl.document.font-weight}"
+          },
+          "margin-block": {
+            "$type": "dimension",
+            "$value": "0px"
+          },
+          "margin-inline": {
+            "$type": "dimension",
+            "$value": "0px"
+          },
+          "padding-block": {
+            "$type": "dimension",
+            "$value": "0px"
+          },
+          "padding-inline": {
+            "$type": "dimension",
+            "$value": "0px"
+          },
+          "mobile": {
+            "flex": {
+              "$type": "other",
+              "$value": "0 0 auto"
+            }
           }
         },
         "value": {
+          "align-items": {
+            "$type": "other",
+            "$value": "flex-start"
+          },
           "color": {
             "$type": "color",
             "$value": "{govnl.document.color}"
@@ -56,6 +102,80 @@
           "font-weight": {
             "$type": "fontWeights",
             "$value": "{govnl.document.font-weight}"
+          },
+          "flex": {
+            "$type": "other",
+            "$value": "1 1 auto"
+          },
+          "margin-block": {
+            "$type": "dimension",
+            "$value": "0px"
+          },
+          "margin-inline": {
+            "$type": "dimension",
+            "$value": "0px"
+          },
+          "min-inline-size": {
+            "$type": "dimension",
+            "$value": "0px"
+          },
+          "overflow-wrap": {
+            "$type": "other",
+            "$value": "anywhere"
+          },
+          "padding-block": {
+            "$type": "dimension",
+            "$value": "0px"
+          },
+          "padding-inline": {
+            "$type": "dimension",
+            "$value": "0px"
+          },
+          "content": {
+            "flex": {
+              "$type": "other",
+              "$value": "1 1 auto"
+            },
+            "min-inline-size": {
+              "$type": "dimension",
+              "$value": "0px"
+            }
+          },
+          "line": {
+            "display": {
+              "$type": "other",
+              "$value": "block"
+            }
+          },
+          "mobile": {
+            "flex": {
+              "$type": "other",
+              "$value": "0 0 auto"
+            }
+          }
+        },
+        "action": {
+          "margin-inline-start": {
+            "$type": "other",
+            "$value": "auto"
+          },
+          "text-align": {
+            "$type": "other",
+            "$value": "end"
+          },
+          "mobile": {
+            "flex": {
+              "$type": "other",
+              "$value": "0 0 auto"
+            },
+            "margin-inline-start": {
+              "$type": "dimension",
+              "$value": "0px"
+            },
+            "text-align": {
+              "$type": "other",
+              "$value": "start"
+            }
           }
         }
       },
@@ -72,6 +192,10 @@
         "$value": "{govnl.space.sm}"
       },
       "head": {
+        "align-items": {
+          "$type": "other",
+          "$value": "center"
+        },
         "title": {
           "column-gap": {
             "$type": "dimension",
@@ -81,6 +205,42 @@
         "column-gap": {
           "$type": "dimension",
           "$value": "{govnl.space.2xs}"
+        }
+      },
+      "title": {
+        "flex": {
+          "$type": "other",
+          "$value": "1 1 auto"
+        },
+        "min-inline-size": {
+          "$type": "dimension",
+          "$value": "0px"
+        }
+      },
+      "heading": {
+        "align-items": {
+          "$type": "other",
+          "$value": "center"
+        },
+        "margin-block": {
+          "$type": "dimension",
+          "$value": "0px"
+        },
+        "margin-inline": {
+          "$type": "dimension",
+          "$value": "0px"
+        }
+      },
+      "heading-text": {
+        "min-inline-size": {
+          "$type": "dimension",
+          "$value": "0px"
+        }
+      },
+      "marker": {
+        "align-items": {
+          "$type": "other",
+          "$value": "center"
         }
       },
       "padding-block-start": {
