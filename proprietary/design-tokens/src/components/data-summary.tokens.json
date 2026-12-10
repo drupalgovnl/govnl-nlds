@@ -253,6 +253,66 @@
         "align-items": {
           "$type": "other",
           "$value": "center"
+        },
+        "background-color": {
+          "$type": "color",
+          "$value": "{govnl.step-indicator.marker.upcoming.background-color}"
+        },
+        "size": {
+          "$type": "dimension",
+          "$value": "{govnl.step-indicator.marker.size}"
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{govnl.step-indicator.marker.upcoming.border-color}"
+        },
+        "border-radius": {
+          "$type": "borderRadius",
+          "$value": "{govnl.step-indicator.marker.border-radius}"
+        },
+        "border-style": {
+          "$type": "other",
+          "$value": "{govnl.step-indicator.marker.border-style}"
+        },
+        "border-width": {
+          "$type": "borderWidth",
+          "$value": "{govnl.step-indicator.marker.border-width}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{govnl.step-indicator.marker.upcoming.number.color}"
+        },
+        "font-family": {
+          "$type": "fontFamilies",
+          "$value": "{govnl.step-indicator.marker.number.font-family}"
+        },
+        "font-size": {
+          "$type": "fontSizes",
+          "$value": "{govnl.step-indicator.marker.number.font-size}"
+        },
+        "font-weight": {
+          "$type": "fontWeights",
+          "$value": "{govnl.step-indicator.marker.number.font-weight}"
+        },
+        "line-height": {
+          "$type": "lineHeights",
+          "$value": "{govnl.step-indicator.marker.number.line-height}"
+        },
+        "padding-block-start": {
+          "$type": "spacing",
+          "$value": "{govnl.step-indicator.marker.padding-block-start}"
+        },
+        "padding-block-end": {
+          "$type": "spacing",
+          "$value": "{govnl.step-indicator.marker.padding-block-end}"
+        },
+        "padding-inline-start": {
+          "$type": "spacing",
+          "$value": "{govnl.step-indicator.marker.padding-inline-start}"
+        },
+        "padding-inline-end": {
+          "$type": "spacing",
+          "$value": "{govnl.step-indicator.marker.padding-inline-end}"
         }
       },
       "padding-block-start": {

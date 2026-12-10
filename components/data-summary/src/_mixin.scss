@@ -45,26 +45,25 @@
 
 @mixin dictu-data-summary__marker {
   align-items: var(--govnl-data-summary-marker-align-items);
-  background-color: var(--govnl-step-indicator-marker-upcoming-background-color);
-  block-size: var(--govnl-step-indicator-marker-size);
-  border-color: var(--govnl-step-indicator-marker-upcoming-border-color);
-  border-radius: var(--govnl-step-indicator-marker-border-radius);
-  border-style: var(--govnl-step-indicator-marker-border-style);
-  border-width: var(--govnl-step-indicator-marker-border-width);
+  background-color: var(--govnl-data-summary-marker-background-color);
+  block-size: var(--govnl-data-summary-marker-size);
+  border-color: var(--govnl-data-summary-marker-border-color);
+  border-radius: var(--govnl-data-summary-marker-border-radius);
+  border-style: var(--govnl-data-summary-marker-border-style);
+  border-width: var(--govnl-data-summary-marker-border-width);
   box-sizing: border-box;
-  color: var(--govnl-step-indicator-marker-upcoming-number-color);
+  color: var(--govnl-data-summary-marker-color);
   display: flex;
   flex-shrink: 0;
-  font-family: var(--govnl-step-indicator-marker-number-font-family);
-  font-size: var(--govnl-step-indicator-marker-number-font-size);
-  font-weight: var(--govnl-step-indicator-marker-number-font-weight);
-  inline-size: var(--govnl-step-indicator-marker-size);
+  font-family: var(--govnl-data-summary-marker-font-family);
+  font-size: var(--govnl-data-summary-marker-font-size);
+  font-weight: var(--govnl-data-summary-marker-font-weight);
+  inline-size: var(--govnl-data-summary-marker-size);
   justify-content: center;
-  line-height: var(--govnl-step-indicator-marker-number-line-height);
-  padding-block: var(--govnl-step-indicator-marker-padding-block-start)
-    var(--govnl-step-indicator-marker-padding-block-end);
-  padding-inline: var(--govnl-step-indicator-marker-padding-inline-start)
-    var(--govnl-step-indicator-marker-padding-inline-end);
+  line-height: var(--govnl-data-summary-marker-line-height);
+  padding-block: var(--govnl-data-summary-marker-padding-block-start) var(--govnl-data-summary-marker-padding-block-end);
+  padding-inline: var(--govnl-data-summary-marker-padding-inline-start)
+    var(--govnl-data-summary-marker-padding-inline-end);
 }
 
 @mixin dictu-data-summary__action {
