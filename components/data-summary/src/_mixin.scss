@@ -6,9 +6,9 @@
 @mixin dictu-data-summary {
   background-color: var(--govnl-data-summary-background-color);
   border-color: var(--govnl-data-summary-border-color);
-  border-radius: var(--govnl-border-border-radius-md);
-  border-style: solid;
-  border-width: var(--govnl-border-border-width-sm);
+  border-radius: var(--govnl-data-summary-border-radius);
+  border-style: var(--govnl-data-summary-border-style);
+  border-width: var(--govnl-data-summary-border-width);
   box-sizing: border-box;
   display: flex;
   flex-direction: column;

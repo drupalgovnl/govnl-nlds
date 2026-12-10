@@ -187,6 +187,18 @@
         "$type": "color",
         "$value": "{govnl.line.subtle.border-color}"
       },
+      "border-style": {
+        "$type": "other",
+        "$value": "solid"
+      },
+      "border-width": {
+        "$type": "borderWidth",
+        "$value": "{govnl.border.border-width.sm}"
+      },
+      "border-radius": {
+        "$type": "borderRadius",
+        "$value": "{govnl.border.border-radius.md}"
+      },
       "row-gap": {
         "$type": "dimension",
         "$value": "{govnl.space.sm}"
