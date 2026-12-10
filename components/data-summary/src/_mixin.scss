@@ -1,0 +1,148 @@
+/**
+ * @license EUPL-1.2
+ * Copyright (c) 2021-2026 dictu
+ */
+
+@mixin dictu-data-summary {
+  background-color: var(--govnl-data-summary-background-color);
+  border-color: var(--govnl-data-summary-border-color);
+  border-radius: var(--govnl-data-summary-border-radius);
+  border-style: var(--govnl-data-summary-border-style);
+  border-width: var(--govnl-data-summary-border-width);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--govnl-data-summary-font-family);
+  font-size: var(--govnl-data-summary-font-size);
+  line-height: var(--govnl-data-summary-line-height);
+  padding-block: var(--govnl-data-summary-padding-block-start) var(--govnl-data-summary-padding-block-end);
+  padding-inline: var(--govnl-data-summary-padding-inline-start) var(--govnl-data-summary-padding-inline-end);
+  row-gap: var(--govnl-data-summary-row-gap);
+}
+
+@mixin dictu-data-summary__head {
+  align-items: var(--govnl-data-summary-head-align-items);
+  column-gap: var(--govnl-data-summary-head-column-gap);
+  display: flex;
+}
+
+@mixin dictu-data-summary__title {
+  flex: var(--govnl-data-summary-title-flex);
+  min-inline-size: var(--govnl-data-summary-title-min-inline-size);
+}
+
+@mixin dictu-data-summary__heading {
+  align-items: var(--govnl-data-summary-heading-align-items);
+  column-gap: var(--govnl-data-summary-head-title-column-gap);
+  display: flex;
+  margin-block: var(--govnl-data-summary-heading-margin-block);
+  margin-inline: var(--govnl-data-summary-heading-margin-inline);
+}
+
+@mixin dictu-data-summary__heading-text {
+  min-inline-size: var(--govnl-data-summary-heading-text-min-inline-size);
+}
+
+@mixin dictu-data-summary__marker {
+  align-items: var(--govnl-data-summary-marker-align-items);
+  background-color: var(--govnl-data-summary-marker-background-color);
+  block-size: var(--govnl-data-summary-marker-size);
+  border-color: var(--govnl-data-summary-marker-border-color);
+  border-radius: var(--govnl-data-summary-marker-border-radius);
+  border-style: var(--govnl-data-summary-marker-border-style);
+  border-width: var(--govnl-data-summary-marker-border-width);
+  box-sizing: border-box;
+  color: var(--govnl-data-summary-marker-color);
+  display: flex;
+  flex-shrink: 0;
+  font-family: var(--govnl-data-summary-marker-font-family);
+  font-size: var(--govnl-data-summary-marker-font-size);
+  font-weight: var(--govnl-data-summary-marker-font-weight);
+  inline-size: var(--govnl-data-summary-marker-size);
+  justify-content: center;
+  line-height: var(--govnl-data-summary-marker-line-height);
+  padding-block: var(--govnl-data-summary-marker-padding-block-start) var(--govnl-data-summary-marker-padding-block-end);
+  padding-inline: var(--govnl-data-summary-marker-padding-inline-start)
+    var(--govnl-data-summary-marker-padding-inline-end);
+}
+
+@mixin dictu-data-summary__action {
+  flex-shrink: 0;
+}
+
+@mixin dictu-data-summary__content {
+  display: flex;
+  flex-direction: column;
+  margin-block: var(--govnl-data-summary-content-margin-block);
+  margin-inline: var(--govnl-data-summary-content-margin-inline);
+  padding-block: var(--govnl-data-summary-content-padding-block);
+  padding-inline: var(--govnl-data-summary-content-padding-inline);
+  row-gap: var(--govnl-data-summary-content-row-gap);
+}
+
+@mixin dictu-data-summary__item {
+  align-items: var(--govnl-data-summary-content-item-align-items);
+  column-gap: var(--govnl-data-summary-content-item-column-gap);
+  display: flex;
+
+  @media (width <= 48em) {
+    flex-direction: column;
+    row-gap: var(--govnl-data-summary-content-item-column-gap);
+  }
+}
+
+@mixin dictu-data-summary__item-label {
+  color: var(--govnl-data-summary-item-label-color);
+  flex: 0 0 var(--govnl-data-summary-content-item-key-flex-basis);
+  font-weight: var(--govnl-data-summary-item-label-font-weight);
+  margin-block: var(--govnl-data-summary-item-label-margin-block);
+  margin-inline: var(--govnl-data-summary-item-label-margin-inline);
+  padding-block: var(--govnl-data-summary-item-label-padding-block);
+  padding-inline: var(--govnl-data-summary-item-label-padding-inline);
+
+  @media (width <= 48em) {
+    flex: var(--govnl-data-summary-item-label-mobile-flex);
+  }
+}
+
+@mixin dictu-data-summary__item-value {
+  align-items: var(--govnl-data-summary-item-value-align-items);
+  color: var(--govnl-data-summary-item-value-color);
+  column-gap: var(--govnl-data-summary-content-item-column-gap);
+  display: flex;
+  flex: var(--govnl-data-summary-item-value-flex);
+  font-weight: var(--govnl-data-summary-item-value-font-weight);
+  margin-block: var(--govnl-data-summary-item-value-margin-block);
+  margin-inline: var(--govnl-data-summary-item-value-margin-inline);
+  min-inline-size: var(--govnl-data-summary-item-value-min-inline-size);
+  overflow-wrap: var(--govnl-data-summary-item-value-overflow-wrap);
+  padding-block: var(--govnl-data-summary-item-value-padding-block);
+  padding-inline: var(--govnl-data-summary-item-value-padding-inline);
+
+  @media (width <= 48em) {
+    flex: var(--govnl-data-summary-item-value-mobile-flex);
+    flex-direction: column;
+    row-gap: var(--govnl-data-summary-content-item-column-gap);
+  }
+}
+
+@mixin dictu-data-summary__item-value-content {
+  flex: var(--govnl-data-summary-item-value-content-flex);
+  min-inline-size: var(--govnl-data-summary-item-value-content-min-inline-size);
+}
+
+@mixin dictu-data-summary__item-value-line {
+  display: var(--govnl-data-summary-item-value-line-display);
+}
+
+@mixin dictu-data-summary__item-action {
+  flex: 0 0 var(--govnl-data-summary-content-item-action-flex-basis);
+  margin-inline-start: var(--govnl-data-summary-item-action-margin-inline-start);
+  text-align: var(--govnl-data-summary-item-action-text-align);
+
+  @media (width <= 48em) {
+    flex: var(--govnl-data-summary-item-action-mobile-flex);
+    margin-inline-start: var(--govnl-data-summary-item-action-mobile-margin-inline-start);
+    text-align: var(--govnl-data-summary-item-action-mobile-text-align);
+  }
+}
