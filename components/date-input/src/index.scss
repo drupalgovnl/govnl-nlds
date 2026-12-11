@@ -1,0 +1,53 @@
+/**
+ * @license EUPL-1.2
+ * Copyright (c) 2021-2025 dictu
+ */
+
+@use "mixin" as mixin;
+@use "pkg:@dictu/utility-focus-ring/src/mixin" as focus-ring-utility;
+
+.dictu-date-input {
+  @include mixin.dictu-date-input;
+
+  &:hover {
+    @include mixin.dictu-date-input-hover;
+  }
+
+  &:active {
+    @include mixin.dictu-date-input-active;
+  }
+
+  &:focus-within {
+    @include focus-ring-utility.dictu-focus-ring;
+    @include mixin.dictu-date-input-focus;
+  }
+}
+
+.dictu-date-input--hover {
+  @include mixin.dictu-date-input-hover;
+}
+
+.dictu-date-input--active {
+  @include mixin.dictu-date-input-active;
+}
+
+.dictu-date-input--focus {
+  @include focus-ring-utility.dictu-focus-ring;
+  @include mixin.dictu-date-input-focus;
+}
+
+.dictu-date-input--error {
+  @include mixin.dictu-date-input--error;
+}
+
+.dictu-date-input__control-wrap {
+  @include mixin.dictu-date-input__control-wrap;
+}
+
+.dictu-date-input__control {
+  @include mixin.dictu-date-input__control;
+}
+
+.dictu-date-input__icon {
+  @include mixin.dictu-date-input__icon;
+}
