@@ -620,6 +620,7 @@
       "components/form-elements/checkbox.tokens": "enabled",
       "components/form-elements/date-input.tokens": "enabled",
       "components/form-elements/fieldset.tokens": "enabled",
+      "components/form-elements/file-selector.tokens": "enabled",
       "components/form-elements/form-field.tokens": "enabled",
       "components/form-elements/label.tokens": "enabled",
       "components/form-elements/radio-button.tokens": "enabled",

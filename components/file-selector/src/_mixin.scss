@@ -1,0 +1,116 @@
+/**
+ * @license EUPL-1.2
+ * Copyright (c) 2021-2026 dictu
+ */
+
+@mixin dictu-file-selector {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--govnl-file-selector-row-gap);
+}
+
+@mixin dictu-file-selector__input {
+  border: 0;
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+@mixin dictu-file-selector__files {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--govnl-file-selector-selected-files-row-gap);
+}
+
+@mixin dictu-selected-file {
+  background-color: var(--govnl-selected-file-background-color);
+  border-color: var(--govnl-selected-file-border-color);
+  border-radius: var(--govnl-selected-file-border-radius);
+  border-style: solid;
+  border-width: var(--govnl-selected-file-border-width);
+  box-sizing: border-box;
+  color: var(--govnl-selected-file-color);
+  display: flex;
+  flex-direction: column;
+  font-family: var(--govnl-selected-file-font-family);
+  font-size: var(--govnl-selected-file-font-size);
+  font-weight: var(--govnl-selected-file-font-weight);
+  line-height: var(--govnl-selected-file-line-height);
+  min-block-size: var(--govnl-selected-file-min-block-size);
+  padding-block: var(--govnl-selected-file-padding-block-start) var(--govnl-selected-file-padding-block-end);
+  padding-inline: var(--govnl-selected-file-padding-inline-start) var(--govnl-selected-file-padding-inline-end);
+}
+
+@mixin dictu-selected-file--error {
+  background-color: var(--govnl-selected-file-error-background-color);
+  border-color: var(--govnl-selected-file-error-border-color);
+  border-width: var(--govnl-selected-file-error-border-width);
+}
+
+@mixin dictu-selected-file__header {
+  align-items: center;
+  column-gap: var(--govnl-selected-file-column-gap);
+  display: flex;
+  min-block-size: calc(
+    var(--govnl-selected-file-min-block-size) - var(--govnl-selected-file-padding-block-start) - var(
+        --govnl-selected-file-padding-block-end
+      )
+  );
+}
+
+@mixin dictu-selected-file__name {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+@mixin dictu-selected-file__actions {
+  align-items: center;
+  column-gap: var(--govnl-selected-file-column-gap);
+  display: flex;
+  flex-shrink: 0;
+}
+
+@mixin dictu-selected-file__icon {
+  --govnl-icon-size: var(--govnl-selected-file-icon-size);
+
+  color: var(--govnl-selected-file-icon-color);
+  flex-shrink: 0;
+}
+
+@mixin dictu-selected-file__icon--error {
+  color: var(--govnl-selected-file-error-icon-color);
+}
+
+@mixin dictu-selected-file__remove-button {
+  flex-shrink: 0;
+}
+
+@mixin dictu-selected-file__body {
+  border-block-start: var(--govnl-selected-file-error-divider-border-width) solid
+    var(--govnl-selected-file-error-divider-border-color);
+  display: flex;
+  flex-direction: column;
+  padding-block-start: var(--govnl-selected-file-error-message-padding-block-start);
+}
+
+@mixin dictu-selected-file__message {
+  color: var(--govnl-selected-file-error-message-color);
+  font-size: var(--govnl-selected-file-error-message-font-size);
+  margin-block: 0;
+  margin-inline: 0;
+}
+
+@mixin dictu-selected-file__description {
+  color: var(--govnl-selected-file-error-description-color);
+  font-size: var(--govnl-selected-file-error-description-font-size);
+  margin-block: 0;
+  margin-inline: 0;
+}

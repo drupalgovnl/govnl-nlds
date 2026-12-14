@@ -1,0 +1,79 @@
+{/* file-selector.mdx */}
+
+import { Canvas, Meta, Markdown, ArgTypes, Title, Subtitle } from '@storybook/addon-docs/blocks';
+import * as FileSelectorStories from './file-selector.stories.js';
+import Readme from './README.md?raw';
+
+<Meta of={FileSelectorStories} title="Componenten/Form elements/File selector" />
+
+<Title>File selector</Title>
+
+<Subtitle>
+  Met de file selector kiest, vervangt of voegt een gebruiker bestanden toe in een formulier.
+</Subtitle>
+
+<Canvas of={FileSelectorStories.Default} sourceState="none" />
+
+## Parameters
+
+<ArgTypes of={FileSelectorStories} />
+
+<Markdown>{Readme}</Markdown>
+
+## Wanneer gebruik je de File selector
+
+Gebruik de file selector wanneer de gebruiker een of meer bestanden moet uploaden. Het label, de
+beschrijving en een eventuele foutmelding op veldniveau komen van de form field. De knop hergebruikt
+de button. Geselecteerde bestanden verschijnen als rijen onder de knop.
+
+## Richtlijnen
+
+- Koppel het label aan het verborgen `input[type="file"]`.
+- Gebruik de knop om de bestandskeuze te openen. De knoptekst volgt de situatie: Kies bestand,
+  Vervang bestand of Nog een bestand.
+- Toon een geselecteerd bestand als rij met de bestandsnaam en een verwijderactie.
+- Bij een fout op bestandsniveau toont de rij een fouticoon, een rode foutmelding en een
+  aanvullende beschrijving.
+
+## Voorbeelden
+
+### Leeg
+
+<Canvas of={FileSelectorStories.Default} />
+
+### Foutmelding op veldniveau
+
+<Canvas of={FileSelectorStories.FieldError} />
+
+### Eén bestand
+
+<Canvas of={FileSelectorStories.SingleFile} />
+
+### Meerdere bestanden
+
+<Canvas of={FileSelectorStories.MultipleFiles} />
+
+### Foutmelding op bestandsniveau
+
+<Canvas of={FileSelectorStories.FileError} />
+
+## Afhankelijkheden
+
+De file selector gebruikt de [Form field component](?path=/docs/componenten-form-elements-form-field--docs)
+en de [Button component](?path=/docs/componenten-button--docs) voor zowel de kies-knop als de verwijderknop.
+Iconen gebruiken de [Icon component](?path=/docs/componenten-icon--docs).
+
+## Relevante WCAG succescriteria
+
+- [WCAG succescriterium 1.3.1](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)
+- [WCAG succescriterium 3.3.1](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)
+- [WCAG succescriterium 4.1.2](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)
+
+## Help mee om deze component te verbeteren
+
+- Neem deel aan de discussie over de File selector component op GitHub.
+- Bied een wijzigingsvoorstel aan op GitHub.
+
+## Heb je hulp nodig?
+
+Heb je een vraag over deze component of het DICTU Design System? [Neem dan contact op met het team](?path=/docs/informatie-team--docs).

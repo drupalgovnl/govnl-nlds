@@ -15,6 +15,7 @@
     "components/form-elements/checkbox.tokens",
     "components/form-elements/date-input.tokens",
     "components/form-elements/fieldset.tokens",
+    "components/form-elements/file-selector.tokens",
     "components/form-elements/form-field.tokens",
     "components/form-elements/label.tokens",
     "components/form-elements/radio-button.tokens",
