@@ -17,6 +17,10 @@
         "$type": "borderRadius",
         "$value": "{govnl.border.border-radius.sm}"
       },
+      "border-style": {
+        "$type": "other",
+        "$value": "solid"
+      },
       "border-width": {
         "$type": "borderWidth",
         "$value": "{govnl.border.border-width.sm}"
