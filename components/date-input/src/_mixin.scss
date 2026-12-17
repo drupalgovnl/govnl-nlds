@@ -6,8 +6,10 @@
 @mixin dictu-date-input {
   align-items: center;
   background-color: var(--govnl-date-input-background-color);
-  border: var(--govnl-date-input-border-width) solid var(--govnl-date-input-border-color);
+  border-color: var(--govnl-date-input-border-color);
   border-radius: var(--govnl-date-input-border-radius);
+  border-style: var(--govnl-date-input-border-style);
+  border-width: var(--govnl-date-input-border-width);
   box-sizing: border-box;
   color: var(--govnl-date-input-color);
   column-gap: var(--govnl-date-input-column-gap);
@@ -42,7 +44,9 @@
 
 @mixin dictu-date-input--error {
   background-color: var(--govnl-date-input-error-background-color);
-  border: var(--govnl-date-input-error-border-width) solid var(--govnl-date-input-error-border-color);
+  border-color: var(--govnl-date-input-error-border-color);
+  border-style: var(--govnl-date-input-border-style);
+  border-width: var(--govnl-date-input-error-border-width);
   color: var(--govnl-date-input-error-color);
 }
 
